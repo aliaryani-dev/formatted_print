@@ -15,4 +15,9 @@ fn main() {
     println!("Base 2  : {:b}",12345); // binary
     println!("Base 8  : {:o}",12345); // octal
     println!("Base 16 : {:x}",12345); // hexadecimal
+    
+    // right justify
+    println!("{number:>5}", number=1);
+
+
 }
