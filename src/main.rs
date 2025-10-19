@@ -9,4 +9,10 @@ fn main() {
         object="the lazy dog",
         subject="the quick brown fox",
         verb="jumps over");
+
+    // using different formats
+    println!("Base 10 : {}", 12345);  // decimal
+    println!("Base 2  : {:b}",12345); // binary
+    println!("Base 8  : {:o}",12345); // octal
+    println!("Base 16 : {:x}",12345); // hexadecimal
 }
